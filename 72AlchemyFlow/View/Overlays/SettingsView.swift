@@ -37,13 +37,13 @@ struct SettingsView: View {
 
                 Section("Legal") {
                     Button {
-                        openURL("https://example.com/privacy-policy")
+                        openURL("https://www.termsfeed.com/live/dc982f02-c00a-4688-a7e1-f7424f4c3c63")
                     } label: {
                         Text("Privacy Policy")
                     }
 
                     Button {
-                        openURL("https://example.com/terms")
+                        openURL("https://www.termsfeed.com/live/1230807b-076c-4777-b064-0e6f8fcf38ca")
                     } label: {
                         Text("Terms of Use")
                     }

@@ -3,29 +3,63 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 70;
+	objectVersion = 60;
 	objects = {
+
+/* Begin PBXBuildFile section */
+		74587A622F3233C700356770 /* AlchemyColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A412F3233C700356770 /* AlchemyColors.swift */; };
+		74587A632F3233C700356770 /* PlayerProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A432F3233C700356770 /* PlayerProgress.swift */; };
+		74587A642F3233C700356770 /* AlchemyCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A452F3233C700356770 /* AlchemyCell.swift */; };
+		74587A652F3233C700356770 /* ElementKind.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A462F3233C700356770 /* ElementKind.swift */; };
+		74587A662F3233C700356770 /* CheckLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A482F3233C700356770 /* CheckLink.swift */; };
+		74587A672F3233C700356770 /* InternetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A492F3233C700356770 /* InternetViewController.swift */; };
+		74587A682F3233C700356770 /* LoaderViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A4A2F3233C700356770 /* LoaderViewController.swift */; };
+		74587A692F3233C700356770 /* AchievementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A4C2F3233C700356770 /* AchievementsView.swift */; };
+		74587A6A2F3233C700356770 /* KnowledgeBaseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A4D2F3233C700356770 /* KnowledgeBaseView.swift */; };
+		74587A6B2F3233C700356770 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A4E2F3233C700356770 /* OnboardingView.swift */; };
+		74587A6C2F3233C700356770 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A4F2F3233C700356770 /* SettingsView.swift */; };
+		74587A6D2F3233C700356770 /* SkillsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A502F3233C700356770 /* SkillsView.swift */; };
+		74587A6E2F3233C700356770 /* AlchemyCellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A522F3233C700356770 /* AlchemyCellView.swift */; };
+		74587A6F2F3233C700356770 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A532F3233C700356770 /* HomeView.swift */; };
+		74587A702F3233C700356770 /* AlchemyGameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A552F3233C700356770 /* AlchemyGameViewModel.swift */; };
+		74587A712F3233C700356770 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A572F3233C700356770 /* AppDelegate.swift */; };
+		74587A722F3233C700356770 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A592F3233C700356770 /* ContentView.swift */; };
+		74587A732F3233C700356770 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A5F2F3233C700356770 /* SceneDelegate.swift */; };
+		74587A742F3233C700356770 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A602F3233C700356770 /* ViewController.swift */; };
+		74587A752F3233C700356770 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 74587A582F3233C700356770 /* Assets.xcassets */; };
+		74587A772F3233C700356770 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 74587A5C2F3233C700356770 /* LaunchScreen.storyboard */; };
+		74587A782F3233C700356770 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 74587A5E2F3233C700356770 /* Main.storyboard */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		05847C55092FEF554B1B652C /* Pods_72AlchemyFlow.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_72AlchemyFlow.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		5BD3944ACF6687AEF637BA67 /* Pods-72AlchemyFlow.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-72AlchemyFlow.release.xcconfig"; path = "Target Support Files/Pods-72AlchemyFlow/Pods-72AlchemyFlow.release.xcconfig"; sourceTree = "<group>"; };
 		74193B912F28A5A70004F61F /* 72AlchemyFlow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 72AlchemyFlow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		74587A412F3233C700356770 /* AlchemyColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlchemyColors.swift; sourceTree = "<group>"; };
+		74587A432F3233C700356770 /* PlayerProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerProgress.swift; sourceTree = "<group>"; };
+		74587A452F3233C700356770 /* AlchemyCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlchemyCell.swift; sourceTree = "<group>"; };
+		74587A462F3233C700356770 /* ElementKind.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElementKind.swift; sourceTree = "<group>"; };
+		74587A482F3233C700356770 /* CheckLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckLink.swift; sourceTree = "<group>"; };
+		74587A492F3233C700356770 /* InternetViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InternetViewController.swift; sourceTree = "<group>"; };
+		74587A4A2F3233C700356770 /* LoaderViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoaderViewController.swift; sourceTree = "<group>"; };
+		74587A4C2F3233C700356770 /* AchievementsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsView.swift; sourceTree = "<group>"; };
+		74587A4D2F3233C700356770 /* KnowledgeBaseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnowledgeBaseView.swift; sourceTree = "<group>"; };
+		74587A4E2F3233C700356770 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		74587A4F2F3233C700356770 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		74587A502F3233C700356770 /* SkillsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillsView.swift; sourceTree = "<group>"; };
+		74587A522F3233C700356770 /* AlchemyCellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlchemyCellView.swift; sourceTree = "<group>"; };
+		74587A532F3233C700356770 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		74587A552F3233C700356770 /* AlchemyGameViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlchemyGameViewModel.swift; sourceTree = "<group>"; };
+		74587A572F3233C700356770 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		74587A582F3233C700356770 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		74587A592F3233C700356770 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		74587A5A2F3233C700356770 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		74587A5B2F3233C700356770 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		74587A5D2F3233C700356770 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		74587A5F2F3233C700356770 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		74587A602F3233C700356770 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		B40260B2DC9C6D6623B70B7F /* Pods-72AlchemyFlow.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-72AlchemyFlow.debug.xcconfig"; path = "Target Support Files/Pods-72AlchemyFlow/Pods-72AlchemyFlow.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		74193BCC2F28A65D0004F61F /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 74193B902F28A5A70004F61F /* 72AlchemyFlow */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		74193BC42F28A65D0004F61F /* 72AlchemyFlow */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (74193BCC2F28A65D0004F61F /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = 72AlchemyFlow; sourceTree = "<group>"; };
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		74193B8E2F28A5A70004F61F /* Frameworks */ = {
@@ -41,7 +75,7 @@
 		74193B882F28A5A70004F61F = {
 			isa = PBXGroup;
 			children = (
-				74193BC42F28A65D0004F61F /* 72AlchemyFlow */,
+				74587A612F3233C700356770 /* 72AlchemyFlow */,
 				74193B922F28A5A70004F61F /* Products */,
 				CE5FA96A91F8E188D1B1FC8F /* Pods */,
 				F9B27EE9DF787668D66DD50A /* Frameworks */,
@@ -54,6 +88,92 @@
 				74193B912F28A5A70004F61F /* 72AlchemyFlow.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		74587A422F3233C700356770 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				74587A412F3233C700356770 /* AlchemyColors.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		74587A442F3233C700356770 /* Progress */ = {
+			isa = PBXGroup;
+			children = (
+				74587A432F3233C700356770 /* PlayerProgress.swift */,
+			);
+			path = Progress;
+			sourceTree = "<group>";
+		};
+		74587A472F3233C700356770 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				74587A442F3233C700356770 /* Progress */,
+				74587A452F3233C700356770 /* AlchemyCell.swift */,
+				74587A462F3233C700356770 /* ElementKind.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		74587A4B2F3233C700356770 /* LoadingView */ = {
+			isa = PBXGroup;
+			children = (
+				74587A482F3233C700356770 /* CheckLink.swift */,
+				74587A492F3233C700356770 /* InternetViewController.swift */,
+				74587A4A2F3233C700356770 /* LoaderViewController.swift */,
+			);
+			path = LoadingView;
+			sourceTree = "<group>";
+		};
+		74587A512F3233C700356770 /* Overlays */ = {
+			isa = PBXGroup;
+			children = (
+				74587A4C2F3233C700356770 /* AchievementsView.swift */,
+				74587A4D2F3233C700356770 /* KnowledgeBaseView.swift */,
+				74587A4E2F3233C700356770 /* OnboardingView.swift */,
+				74587A4F2F3233C700356770 /* SettingsView.swift */,
+				74587A502F3233C700356770 /* SkillsView.swift */,
+			);
+			path = Overlays;
+			sourceTree = "<group>";
+		};
+		74587A542F3233C700356770 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				74587A4B2F3233C700356770 /* LoadingView */,
+				74587A512F3233C700356770 /* Overlays */,
+				74587A522F3233C700356770 /* AlchemyCellView.swift */,
+				74587A532F3233C700356770 /* HomeView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		74587A562F3233C700356770 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				74587A552F3233C700356770 /* AlchemyGameViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		74587A612F3233C700356770 /* 72AlchemyFlow */ = {
+			isa = PBXGroup;
+			children = (
+				74587A422F3233C700356770 /* Design */,
+				74587A472F3233C700356770 /* Model */,
+				74587A542F3233C700356770 /* View */,
+				74587A562F3233C700356770 /* ViewModel */,
+				74587A572F3233C700356770 /* AppDelegate.swift */,
+				74587A582F3233C700356770 /* Assets.xcassets */,
+				74587A592F3233C700356770 /* ContentView.swift */,
+				74587A5A2F3233C700356770 /* Info.plist */,
+				74587A5C2F3233C700356770 /* LaunchScreen.storyboard */,
+				74587A5E2F3233C700356770 /* Main.storyboard */,
+				74587A5F2F3233C700356770 /* SceneDelegate.swift */,
+				74587A602F3233C700356770 /* ViewController.swift */,
+			);
+			path = 72AlchemyFlow;
 			sourceTree = "<group>";
 		};
 		CE5FA96A91F8E188D1B1FC8F /* Pods */ = {
@@ -88,9 +208,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				74193BC42F28A65D0004F61F /* 72AlchemyFlow */,
 			);
 			name = 72AlchemyFlow;
 			productName = 72AlchemyFlow;
@@ -135,6 +252,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				74587A752F3233C700356770 /* Assets.xcassets in Resources */,
+				74587A772F3233C700356770 /* LaunchScreen.storyboard in Resources */,
+				74587A782F3233C700356770 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -170,10 +290,48 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				74587A622F3233C700356770 /* AlchemyColors.swift in Sources */,
+				74587A632F3233C700356770 /* PlayerProgress.swift in Sources */,
+				74587A642F3233C700356770 /* AlchemyCell.swift in Sources */,
+				74587A652F3233C700356770 /* ElementKind.swift in Sources */,
+				74587A662F3233C700356770 /* CheckLink.swift in Sources */,
+				74587A672F3233C700356770 /* InternetViewController.swift in Sources */,
+				74587A682F3233C700356770 /* LoaderViewController.swift in Sources */,
+				74587A692F3233C700356770 /* AchievementsView.swift in Sources */,
+				74587A6A2F3233C700356770 /* KnowledgeBaseView.swift in Sources */,
+				74587A6B2F3233C700356770 /* OnboardingView.swift in Sources */,
+				74587A6C2F3233C700356770 /* SettingsView.swift in Sources */,
+				74587A6D2F3233C700356770 /* SkillsView.swift in Sources */,
+				74587A6E2F3233C700356770 /* AlchemyCellView.swift in Sources */,
+				74587A6F2F3233C700356770 /* HomeView.swift in Sources */,
+				74587A702F3233C700356770 /* AlchemyGameViewModel.swift in Sources */,
+				74587A712F3233C700356770 /* AppDelegate.swift in Sources */,
+				74587A722F3233C700356770 /* ContentView.swift in Sources */,
+				74587A732F3233C700356770 /* SceneDelegate.swift in Sources */,
+				74587A742F3233C700356770 /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		74587A5C2F3233C700356770 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				74587A5B2F3233C700356770 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		74587A5E2F3233C700356770 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				74587A5D2F3233C700356770 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		74193BA52F28A5A80004F61F /* Debug */ = {
@@ -186,6 +344,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 72AlchemyFlow/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "CheknR AlchemyFlow";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -197,7 +356,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.mycompany.-2AlchemyFlow";
+				PRODUCT_BUNDLE_IDENTIFIER = com.rya.ch2knr7lch1myfl9;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -223,6 +382,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 72AlchemyFlow/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "CheknR AlchemyFlow";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -234,7 +394,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.mycompany.-2AlchemyFlow";
+				PRODUCT_BUNDLE_IDENTIFIER = com.rya.ch2knr7lch1myfl9;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
