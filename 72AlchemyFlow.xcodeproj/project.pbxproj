@@ -11,9 +11,6 @@
 		74587A632F3233C700356770 /* PlayerProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A432F3233C700356770 /* PlayerProgress.swift */; };
 		74587A642F3233C700356770 /* AlchemyCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A452F3233C700356770 /* AlchemyCell.swift */; };
 		74587A652F3233C700356770 /* ElementKind.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A462F3233C700356770 /* ElementKind.swift */; };
-		74587A662F3233C700356770 /* CheckLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A482F3233C700356770 /* CheckLink.swift */; };
-		74587A672F3233C700356770 /* InternetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A492F3233C700356770 /* InternetViewController.swift */; };
-		74587A682F3233C700356770 /* LoaderViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A4A2F3233C700356770 /* LoaderViewController.swift */; };
 		74587A692F3233C700356770 /* AchievementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A4C2F3233C700356770 /* AchievementsView.swift */; };
 		74587A6A2F3233C700356770 /* KnowledgeBaseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A4D2F3233C700356770 /* KnowledgeBaseView.swift */; };
 		74587A6B2F3233C700356770 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74587A4E2F3233C700356770 /* OnboardingView.swift */; };
@@ -39,9 +36,6 @@
 		74587A432F3233C700356770 /* PlayerProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerProgress.swift; sourceTree = "<group>"; };
 		74587A452F3233C700356770 /* AlchemyCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlchemyCell.swift; sourceTree = "<group>"; };
 		74587A462F3233C700356770 /* ElementKind.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElementKind.swift; sourceTree = "<group>"; };
-		74587A482F3233C700356770 /* CheckLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckLink.swift; sourceTree = "<group>"; };
-		74587A492F3233C700356770 /* InternetViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InternetViewController.swift; sourceTree = "<group>"; };
-		74587A4A2F3233C700356770 /* LoaderViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoaderViewController.swift; sourceTree = "<group>"; };
 		74587A4C2F3233C700356770 /* AchievementsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsView.swift; sourceTree = "<group>"; };
 		74587A4D2F3233C700356770 /* KnowledgeBaseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnowledgeBaseView.swift; sourceTree = "<group>"; };
 		74587A4E2F3233C700356770 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
@@ -116,16 +110,6 @@
 			path = Model;
 			sourceTree = "<group>";
 		};
-		74587A4B2F3233C700356770 /* LoadingView */ = {
-			isa = PBXGroup;
-			children = (
-				74587A482F3233C700356770 /* CheckLink.swift */,
-				74587A492F3233C700356770 /* InternetViewController.swift */,
-				74587A4A2F3233C700356770 /* LoaderViewController.swift */,
-			);
-			path = LoadingView;
-			sourceTree = "<group>";
-		};
 		74587A512F3233C700356770 /* Overlays */ = {
 			isa = PBXGroup;
 			children = (
@@ -141,7 +125,6 @@
 		74587A542F3233C700356770 /* View */ = {
 			isa = PBXGroup;
 			children = (
-				74587A4B2F3233C700356770 /* LoadingView */,
 				74587A512F3233C700356770 /* Overlays */,
 				74587A522F3233C700356770 /* AlchemyCellView.swift */,
 				74587A532F3233C700356770 /* HomeView.swift */,
@@ -294,9 +277,6 @@
 				74587A632F3233C700356770 /* PlayerProgress.swift in Sources */,
 				74587A642F3233C700356770 /* AlchemyCell.swift in Sources */,
 				74587A652F3233C700356770 /* ElementKind.swift in Sources */,
-				74587A662F3233C700356770 /* CheckLink.swift in Sources */,
-				74587A672F3233C700356770 /* InternetViewController.swift in Sources */,
-				74587A682F3233C700356770 /* LoaderViewController.swift in Sources */,
 				74587A692F3233C700356770 /* AchievementsView.swift in Sources */,
 				74587A6A2F3233C700356770 /* KnowledgeBaseView.swift in Sources */,
 				74587A6B2F3233C700356770 /* OnboardingView.swift in Sources */,
@@ -341,10 +321,10 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 72AlchemyFlow/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "CheknR AlchemyFlow";
+				INFOPLIST_KEY_CFBundleDisplayName = "Сravitor AlchemyFlow";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -379,10 +359,10 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 72AlchemyFlow/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "CheknR AlchemyFlow";
+				INFOPLIST_KEY_CFBundleDisplayName = "Сravitor AlchemyFlow";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
